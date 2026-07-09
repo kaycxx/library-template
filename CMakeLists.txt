@@ -28,12 +28,23 @@ file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
 )
 list(SORT SOURCES)
 
+file(GLOB_RECURSE HEADERS CONFIGURE_DEPENDS
+    include/*.hpp
+)
+list(SORT HEADERS)
+
 option(BUILD_SHARED_LIBS "Build shared libraries" ON)
 
 add_library(${PACKAGE_NAME}
     ${SOURCES}
 )
 add_library(${NAMESPACE}::${NAME} ALIAS ${PACKAGE_NAME})
+
+target_sources(${PACKAGE_NAME} PUBLIC
+    FILE_SET HEADERS
+    BASE_DIRS include
+    FILES ${HEADERS}
+)
 
 set_target_properties(${PACKAGE_NAME} PROPERTIES
     OUTPUT_NAME ${PACKAGE_NAME}
