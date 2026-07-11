@@ -1,10 +1,16 @@
 // SPDX-FileCopyrightText: 2026 Klaus Reimer <k@ailis.de>
 // SPDX-License-Identifier: MIT
 
-#include <gtest/gtest.h>
+#include <kaycxx/assert.hpp>
+#include <kaycxx/library-template.hpp>
+#include <kaycxx/test.hpp>
 
-#include "kaycxx/library-template.hpp"
+using namespace kaycxx::assert;
+using namespace kaycxx::library_template;
+using namespace kaycxx::test;
 
-TEST(LibraryTemplateTest, sums_two_values) {
-    EXPECT_EQ(3, kaycxx::library_template::sum(1, 2));
+suite("sum") {
+    it("sums two values", [] {
+        assert_equal(sum(1, 2), 3);
+    });
 }
