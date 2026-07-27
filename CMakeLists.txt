@@ -5,7 +5,7 @@ set(NAMESPACE kaycxx)
 set(PACKAGE_NAME ${NAMESPACE}-${NAME})
 
 project(${PACKAGE_NAME}
-    VERSION 1.3.0
+    VERSION 1.4.0
     DESCRIPTION "C++ library template"
     HOMEPAGE_URL "https://github.com/${NAMESPACE}/${NAME}"
     LANGUAGES CXX
