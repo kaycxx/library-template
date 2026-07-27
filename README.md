@@ -23,7 +23,7 @@ int main() {
 CMake users consume the installed package with:
 
 ```cmake
-find_package(kaycxx-library-template 1.0.0 CONFIG REQUIRED)
+find_package(kaycxx-library-template 1.3.0 CONFIG REQUIRED)
 target_link_libraries(my-target PRIVATE kaycxx::library-template)
 ```
 
