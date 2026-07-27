@@ -30,7 +30,7 @@ target_link_libraries(my-target PRIVATE kaycxx::library-template)
 Non-CMake users can use pkg-config:
 
 ```sh
-c++ $(pkg-config --cflags kaycxx-library-template) -c main.cpp
+c++ -std=c++23 $(pkg-config --cflags kaycxx-library-template) -c main.cpp
 c++ main.o $(pkg-config --libs kaycxx-library-template)
 ```
 

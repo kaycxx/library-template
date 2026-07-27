@@ -8,7 +8,6 @@ if(CMAKE_CXX_COMPILER_ID STREQUAL "GNU")
         # Additional useful diagnostics not covered by the base trio above
         # on GCC 14, or stricter levels than the defaults they enable.
         -Walloca
-        -Walloc-zero
         -Warith-conversion
         -Wcast-align=strict
         -Wcast-qual
